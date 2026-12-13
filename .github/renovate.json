@@ -17,7 +17,9 @@
   "minimumReleaseAgeBehaviour": "timestamp-optional",
   "prCreation": "not-pending",
   "rebaseWhen": "behind-base-branch",
-  "dependencyDashboardLabels": ["dependencies"],
+  "dependencyDashboard": {
+    "labels": ["dependencies"]
+  },
   "packageRules": [
     {
       "matchUpdateTypes": ["major"],
